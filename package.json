@@ -1,0 +1,14 @@
+{
+  "name": "minecraft-npc-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.39.0"
+  }
+}
